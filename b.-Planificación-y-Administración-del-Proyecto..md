@@ -16,14 +16,12 @@
 2.1.1 Alta: 
 2.1.2 Media:
 2.1.3 Baja:
-
 ```
 #### 2.2. Historias de usuario por Secuencia.
 ```
 2.3.1 Muy a Menudo:
 2.3.2 A Menudo:
 2.3.3 Rara Vez:
-
 ```
 
 ### 3. Plan de iteraciones en forma dedesarrollo incremental. 
@@ -32,8 +30,8 @@
 
 ### 4. Descomposición de cada user story en tareas. 
 ```
-Servidor:
-Cliente:
+4.1 Servidor:
+4.2 Cliente:
 ```
 
 ### 5. Asignación de tareas a cada miembro del equipo. 
