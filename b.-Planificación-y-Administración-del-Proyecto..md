@@ -1,3 +1,9 @@
+<p align="center">
+<img src="https://res.cloudinary.com/dek4evg4t/image/upload/v1552778011/CE2103/Scrabble/scrabbleCE2103_cropped.png" width="250"/>
+</p>
+
+***
+
 ### 1. Lista de features e historias de usuario identificados de la especificación.
 #### 1.1. Hisorias de Usuario.
 ```
