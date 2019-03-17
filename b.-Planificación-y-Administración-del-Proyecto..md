@@ -19,9 +19,9 @@
 ```
 #### 2.2. Historias de usuario por Secuencia.
 ```
-2.3.1 Muy a Menudo:
-2.3.2 A Menudo:
-2.3.3 Rara Vez:
+2.2.1 Muy a Menudo:
+2.2.2 A Menudo:
+2.2.3 Rara Vez:
 ```
 
 ### 3. Plan de iteraciones en forma dedesarrollo incremental. 
