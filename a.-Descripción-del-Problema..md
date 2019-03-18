@@ -25,7 +25,7 @@ La cantidad de fichas por letra y puntaje es:
 ```
 Scrabble es un juego cliente-servidor. El servidor lleva el control de la puntuación de los jugadores y del estado actual del tablero. El servidor tiene un diccionario de palabras para validar que las palabras propuestas por los jugadores sean correctas.
 
-Detalles Tecnicos respecto a Cliente-Servidor:
+Detalles Técnicos respecto a Cliente-Servidor:
 
 ```
 
