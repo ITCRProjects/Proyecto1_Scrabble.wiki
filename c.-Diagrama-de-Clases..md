@@ -19,9 +19,16 @@ A continuación se presentan los diagramas de clases del proyecto clasificados e
 
 ![](https://github.com/CE2103/Proyecto1_Scrabble/blob/master/Diagramas%20UML/Estructuras%20de%20Datos.png)
 
+![](https://github.com/CE2103/Proyecto1_Scrabble/blob/master/Diagramas%20UML/StringList.png)
+
 ### 4. Utilidades
 
+![](https://github.com/CE2103/Proyecto1_Scrabble/blob/master/Diagramas%20UML/Diccionario.png)
+
+
 ### 5. Manejadores de lógica del juego:
+
+![](https://github.com/CE2103/Proyecto1_Scrabble/blob/master/Diagramas%20UML/Manejador%20de%20L%C3%B3gica.png)
 
 
 ***
