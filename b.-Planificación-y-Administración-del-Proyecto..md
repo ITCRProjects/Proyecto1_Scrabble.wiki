@@ -5,7 +5,7 @@
 ***
 
 ### 1. Lista de features e historias de usuario identificados de la especificación.
-#### 1.1. Hisorias de Usuario.
+#### 1.1. Historias de Usuario.
 ```
 Historias de Usuario:
 
