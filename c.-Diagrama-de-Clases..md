@@ -11,9 +11,13 @@ A continuación se presentan los diagramas de clases del proyecto clasificados e
 
 ### 2. Interfaz gráfica de usuario:
 
-![](https://github.com/CE2103/Proyecto1_Scrabble/blob/master/Diagramas%20UML/Estructuras%20de%20Datos.png)
+![](https://github.com/CE2103/Proyecto1_Scrabble/blob/master/Diagramas%20UML/Interfaz%20Gr%C3%A1fica%2002.png)
+
+![](https://github.com/CE2103/Proyecto1_Scrabble/blob/master/Diagramas%20UML/Interfaz%20Gr%C3%A1fica%2001.png)
 
 ### 3. Estructuras de datos y algoritmos:
+
+![](https://github.com/CE2103/Proyecto1_Scrabble/blob/master/Diagramas%20UML/Estructuras%20de%20Datos.png)
 
 ### 4. Utilidades
 
