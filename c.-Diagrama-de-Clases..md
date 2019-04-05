@@ -7,6 +7,8 @@ A continuación se presentan los diagramas de clases del proyecto clasificados e
 
 ### 1. Comunicaciones:
 
+![](https://github.com/CE2103/Proyecto1_Scrabble/blob/master/Diagramas%20UML/Comunicaciones.png)
+
 ### 2. Interfaz gráfica de usuario:
 
 ### 3. Estructuras de datos y algoritmos:
