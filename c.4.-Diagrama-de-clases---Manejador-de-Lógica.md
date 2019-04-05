@@ -1,1 +1,0 @@
-![](https://github.com/CE2103/Proyecto1_Scrabble/blob/master/Diagramas%20UML/Manejador%20de%20L%C3%B3gica.png)
