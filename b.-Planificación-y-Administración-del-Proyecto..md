@@ -135,7 +135,7 @@ aplicación de escritorio.
 2.2.3 Rara Vez:
 ```
 
-### 3. Plan de iteraciones en forma dedesarrollo incremental. 
+### 3. Plan de iteraciones en forma de desarrollo incremental. 
 
 
 
