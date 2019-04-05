@@ -5,8 +5,15 @@
 A continuación se presentan los diagramas de clases del proyecto clasificados en comunicaciones, estructuras de datos y algoritmos, interfaz gráfica de usuario, utilidades y manejadores de lógica del juego.
 
 
-### 1. 
----
----
+### 1. Comunicaciones:
+
+### 2. Interfaz gráfica de usuario:
+
+### 3. Estructuras de datos y algoritmos:
+
+### 4. Utilidades
+
+### 5. Manejadores de lógica del juego:
+
 
 ***
