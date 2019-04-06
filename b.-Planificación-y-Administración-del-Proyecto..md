@@ -97,6 +97,10 @@ Jugador:
 Cliente:
 25. Como usuario deseo que el cliente funcione como una aplicación de escritorio.
 
+
+
+![](https://github.com/CE2103/Proyecto1_Scrabble/blob/master/Tablas%20de%20historias%20de%20usuario/Estudio%20de%20criticalidad.png)
+
 ```
 #### II. Análisis de secuencia de uso
 ```
@@ -152,13 +156,19 @@ Cliente:
 27. Como usuario deseo que se muestre una pantalla al jugador que le permita crear un nuevo juego en el servidor.
 
 
+https://github.com/CE2103/Proyecto1_Scrabble/blob/master/Tablas%20de%20historias%20de%20usuario/Secuencia%20de%20uso.png
+
 ```
+### III. Minimal system spam
+---
+https://github.com/CE2103/Proyecto1_Scrabble/blob/master/Tablas%20de%20historias%20de%20usuario/Minimal%20system%20span.png
+---
 
-### III. Plan de iteraciones en forma de desarrollo incremental. 
+### IV. Plan de iteraciones en forma de desarrollo incremental. 
 
 
 
-### IV. Descomposición de cada user story en tareas. 
+### V. Descomposición de cada user story en tareas. 
 ```
 i. Servidor:
 * Creación de Diccionario de Palabras
@@ -208,5 +218,5 @@ iii. Jugador:
 * Enviar las puntuaciones de los demás jugadores al servidor.
 ```
 
-### V. Asignación de tareas a cada miembro del equipo. 
+### VI. Asignación de tareas a cada miembro del equipo. 
 Para más información, diríjase a: [Asignación de Tareas](https://github.com/CE2103/Proyecto1_Scrabble/projects/1)
