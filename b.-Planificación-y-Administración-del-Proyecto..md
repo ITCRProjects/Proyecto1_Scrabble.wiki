@@ -97,11 +97,11 @@ Jugador:
 Cliente:
 25. Como usuario deseo que el cliente funcione como una aplicación de escritorio.
 
-
+```
 
 ![](https://github.com/CE2103/Proyecto1_Scrabble/blob/master/Tablas%20de%20historias%20de%20usuario/Estudio%20de%20criticalidad.png)
 
-```
+
 #### II. Análisis de secuencia de uso
 ```
 i. Muy a Menudo:
@@ -156,13 +156,14 @@ Cliente:
 27. Como usuario deseo que se muestre una pantalla al jugador que le permita crear un nuevo juego en el servidor.
 
 
+```
 https://github.com/CE2103/Proyecto1_Scrabble/blob/master/Tablas%20de%20historias%20de%20usuario/Secuencia%20de%20uso.png
 
-```
+
 ### III. Minimal system spam
----
+
 https://github.com/CE2103/Proyecto1_Scrabble/blob/master/Tablas%20de%20historias%20de%20usuario/Minimal%20system%20span.png
----
+
 
 ### IV. Plan de iteraciones en forma de desarrollo incremental. 
 
