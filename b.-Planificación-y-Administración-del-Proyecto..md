@@ -157,12 +157,13 @@ Cliente:
 
 
 ```
-https://github.com/CE2103/Proyecto1_Scrabble/blob/master/Tablas%20de%20historias%20de%20usuario/Secuencia%20de%20uso.png
+
+![](https://github.com/CE2103/Proyecto1_Scrabble/blob/master/Tablas%20de%20historias%20de%20usuario/Secuencia%20de%20uso.png)
 
 
 ### III. Minimal system spam
 
-https://github.com/CE2103/Proyecto1_Scrabble/blob/master/Tablas%20de%20historias%20de%20usuario/Minimal%20system%20span.png
+![](https://github.com/CE2103/Proyecto1_Scrabble/blob/master/Tablas%20de%20historias%20de%20usuario/Minimal%20system%20span.png)
 
 
 ### IV. Plan de iteraciones en forma de desarrollo incremental. 
