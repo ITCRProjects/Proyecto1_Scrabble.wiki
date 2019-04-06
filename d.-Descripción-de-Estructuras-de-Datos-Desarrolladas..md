@@ -1,7 +1,3 @@
-<p align="center">
-<img src="https://res.cloudinary.com/dek4evg4t/image/upload/v1552778011/CE2103/Scrabble/scrabbleCE2103_cropped.png" width="250"/>
-</p>
-
 **Cola:**  Para implementar la cola se va crear las dos operaciones necesarias de las listas de cola enqueue y dequeue estas van a servir para hacer que los clientes entren en cola hasta que termine el juego que esta en proceso o hasta que entre un segundo jugador, cuando se cumplen los dos casos se van a remover de la lista los primeros usuarios en entrar y se van a ingresar al juego. 
 
 <p align="center">
